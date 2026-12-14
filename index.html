@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<!-- Doctype HTML5: avisa ao navegador que a página usa o padrão HTML5 -->
+<html lang="pt-BR">
+<head>
+  <!-- Codificação de caracteres para exibir acentos corretamente -->
+  <meta charset="UTF-8">
+  <!-- Faz o site se adaptar à largura da tela (celular, tablet, computador) -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfólio de Julia Sunmy - Enfermagem e Ciência de Dados">
+  <title>Julia Sunmy | Portfólio</title>
+
+  <!-- Fonte Poppins (Google Fonts) - apenas fonte, não é framework -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Folha de estilo própria (CSS puro, sem frameworks) -->
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+
+  <!-- ================= CABEÇALHO E MENU =================
+       O menu fica fixo no topo e aparece em todas as seções.
+       Cada link leva a uma seção da página por âncora (#id). -->
+  <header class="cabecalho">
+    <a href="#sobre" class="logo">Julia<span>Sunmy</span></a>
+
+    <nav class="menu" id="menu" aria-label="Menu principal">
+      <a href="#sobre" class="menu-link">Sobre mim</a>
+      <a href="#formacao" class="menu-link">Formação</a>
+      <a href="#portfolio" class="menu-link">Portfólio</a>
+      <a href="#contato" class="menu-link">Contato</a>
+    </nav>
+
+    <div class="acoes">
+      <!-- Botão que alterna entre tema claro e escuro (controlado no script.js) -->
+      <button class="botao-tema" id="botaoTema" aria-label="Alternar tema claro/escuro">🌙</button>
+      <!-- Botão "hambúrguer": só aparece no celular e abre/fecha o menu -->
+      <button class="botao-menu" id="botaoMenu" aria-label="Abrir menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ================= SEÇÃO 1: SOBRE MIM ================= -->
+    <section id="sobre" class="secao secao-sobre">
+      <div class="container sobre-grid">
+        <div class="sobre-texto">
+          <p class="etiqueta">Olá, eu sou</p>
+          <h1>Julia Sunmy</h1>
+          <h2 class="subtitulo">Estudante de Enfermagem e Ciência de Dados</h2>
+          <p>
+            Nasci em Lima, no Peru, morei em Toyohashi, no Japão, dos 3 aos 10 anos
+            e depois me mudei para o Brasil, onde moro desde então. Hoje vivo em São Paulo,
+            onde curso Enfermagem na Unifesp e, ao mesmo tempo, Ciência de Dados na Uninter.
+          </p>
+          <p>
+            Meu objetivo é unir as duas áreas: usar dados e tecnologia para resolver
+            problemas reais da saúde, atuando com análise de dados em saúde e healthtech.
+          </p>
+
+          <!-- Lista de hobbies e interesses -->
+          <h3>Hobbies e interesses</h3>
+          <ul class="lista-tags">
+            <li>🎶 Canto no coral</li>
+            <li>🇯🇵 Dou aulas de japonês</li>
+            <li>🌎 Aprender idiomas</li>
+            <li>🤖 IA e automações</li>
+          </ul>
+
+          <a href="#contato" class="botao">Fale comigo</a>
+        </div>
+
+        <!-- Foto de perfil: se tiver uma foto, salve como "foto.jpg" na pasta "imagens"
+             e troque a div abaixo por: <img src="imagens/foto.jpg" alt="Foto de Julia Sunmy" class="foto"> -->
+        <div class="foto foto-iniciais" aria-hidden="true">JS</div>
+      </div>
+    </section>
+
+    <!-- ================= SEÇÃO 2: FORMAÇÃO ================= -->
+    <section id="formacao" class="secao">
+      <div class="container">
+        <h2 class="titulo-secao">Formação</h2>
+
+        <!-- Formação acadêmica em formato de cartões -->
+        <div class="grade-cartoes">
+          <article class="cartao">
+            <span class="cartao-icone">🩺</span>
+            <h3>Bacharelado em Enfermagem</h3>
+            <p class="cartao-local">Universidade Federal de São Paulo (Unifesp)</p>
+            <p>Curso presencial em período integral. Em andamento.</p>
+          </article>
+
+          <article class="cartao">
+            <span class="cartao-icone">📊</span>
+            <h3>Graduação em Ciência de Dados</h3>
+            <p class="cartao-local">Centro Universitário Internacional Uninter</p>
+            <p>Curso a distância. Previsão de conclusão: abril de 2028.</p>
+          </article>
+
+          <article class="cartao">
+            <span class="cartao-icone">🔬</span>
+            <h3>Iniciação Científica (PIBIT/CNPq)</h3>
+            <p class="cartao-local">Unifesp</p>
+            <p>Pesquisa sobre bactérias multirresistentes com dados públicos do DataSUS.</p>
+          </article>
+
+          <article class="cartao">
+            <span class="cartao-icone">📄</span>
+            <h3>Publicação científica</h3>
+            <p class="cartao-local">Revista Brasileira de Enfermagem (2026)</p>
+            <p>Coautora de revisão de escopo sobre inteligência artificial e violência interpessoal.</p>
+          </article>
+        </div>
+
+        <!-- Idiomas com barras de nível (largura definida no CSS) -->
+        <h3 class="subtitulo-secao">Idiomas</h3>
+        <ul class="idiomas">
+          <li>
+            <div class="idioma-topo"><strong>Espanhol</strong><span>Nativo</span></div>
+            <div class="barra"><div class="nivel" style="width: 100%"></div></div>
+          </li>
+          <li>
+            <div class="idioma-topo"><strong>Português</strong><span>Fluente</span></div>
+            <div class="barra"><div class="nivel" style="width: 95%"></div></div>
+          </li>
+          <li>
+            <div class="idioma-topo"><strong>Japonês</strong><span>Avançado (professora)</span></div>
+            <div class="barra"><div class="nivel" style="width: 90%"></div></div>
+          </li>
+          <li>
+            <div class="idioma-topo"><strong>Inglês</strong><span>Intermediário</span></div>
+            <div class="barra"><div class="nivel" style="width: 60%"></div></div>
+          </li>
+        </ul>
+
+        <!-- Ferramentas e tecnologias que estudo -->
+        <h3 class="subtitulo-secao">Ferramentas</h3>
+        <ul class="lista-tags">
+          <li>Python</li>
+          <li>pandas</li>
+          <li>R</li>
+          <li>MySQL</li>
+          <li>Streamlit</li>
+          <li>Git e GitHub</li>
+          <li>HTML, CSS e JavaScript</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ================= SEÇÃO 3: PORTFÓLIO =================
+         Cada cartão tem um link para um trabalho real.
+         TROQUE os endereços marcados com "COLOQUE-AQUI" pelos seus links. -->
+    <section id="portfolio" class="secao">
+      <div class="container">
+        <h2 class="titulo-secao">Portfólio</h2>
+
+        <div class="grade-cartoes">
+          <article class="cartao projeto">
+            <span class="cartao-icone">🌿</span>
+            <h3>App Estilo de Vida Fantástico</h3>
+            <p>
+              Aplicação web que aplica o Questionário Estilo de Vida Fantástico,
+              calcula a pontuação e mostra gráficos dos resultados.
+            </p>
+            <ul class="lista-tags pequena">
+              <li>Python</li><li>Streamlit</li><li>pandas</li><li>Matplotlib</li><li>Google Sheets</li>
+            </ul>
+            <!-- target="_blank" abre o link em nova aba, sem sair do portfólio -->
+            <a href="COLOQUE-AQUI-O-LINK-DO-APP" class="botao botao-pequeno" target="_blank" rel="noopener">Ver projeto</a>
+          </article>
+
+          <article class="cartao projeto">
+            <span class="cartao-icone">🦠</span>
+            <h3>Pesquisa com dados do DataSUS</h3>
+            <p>
+              Iniciação científica que analisa bactérias multirresistentes usando bases
+              públicas de saúde (SIH, SIM, Sinan, CNES e IBGE).
+            </p>
+            <ul class="lista-tags pequena">
+              <li>DataSUS</li><li>Análise de dados</li><li>Saúde pública</li>
+            </ul>
+            <a href="COLOQUE-AQUI-O-LINK-DA-PESQUISA" class="botao botao-pequeno" target="_blank" rel="noopener">Ver projeto</a>
+          </article>
+
+          <article class="cartao projeto">
+            <span class="cartao-icone">📱</span>
+            <h3>Perfil Juh.data</h3>
+            <p>
+              Perfil no Instagram onde produzo conteúdo sobre saúde, ciência de dados
+              e rotina, sempre com base em fontes científicas.
+            </p>
+            <ul class="lista-tags pequena">
+              <li>Divulgação científica</li><li>Saúde</li><li>Dados</li>
+            </ul>
+            <a href="COLOQUE-AQUI-O-LINK-DO-INSTAGRAM" class="botao botao-pequeno" target="_blank" rel="noopener">Ver perfil</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SEÇÃO 4: CONTATO =================
+         Formulário com nome, e-mail e mensagem.
+         "novalidate" desliga a validação automática do navegador,
+         porque a validação é feita por nós no script.js -->
+    <section id="contato" class="secao">
+      <div class="container contato-container">
+        <h2 class="titulo-secao">Contato</h2>
+        <p class="centro">Quer conversar sobre saúde, dados ou algum projeto? Me mande uma mensagem!</p>
+
+        <form id="formContato" class="formulario" novalidate>
+          <div class="campo">
+            <label for="nome">Nome</label>
+            <input type="text" id="nome" name="nome" placeholder="Seu nome">
+            <!-- Espaço onde o JavaScript mostra o erro deste campo -->
+            <small class="erro" id="erroNome"></small>
+          </div>
+
+          <div class="campo">
+            <label for="email">E-mail</label>
+            <input type="email" id="email" name="email" placeholder="usuario@dominio.com">
+            <small class="erro" id="erroEmail"></small>
+          </div>
+
+          <div class="campo">
+            <label for="mensagem">Mensagem</label>
+            <textarea id="mensagem" name="mensagem" rows="5" placeholder="Escreva sua mensagem"></textarea>
+            <small class="erro" id="erroMensagem"></small>
+          </div>
+
+          <button type="submit" class="botao">Enviar mensagem</button>
+        </form>
+
+        <!-- Links para redes profissionais -->
+        <div class="redes">
+          <a href="COLOQUE-AQUI-O-LINK-DO-LINKEDIN" target="_blank" rel="noopener">LinkedIn</a>
+          <a href="COLOQUE-AQUI-O-LINK-DO-GITHUB" target="_blank" rel="noopener">GitHub</a>
+          <a href="COLOQUE-AQUI-O-LINK-DO-INSTAGRAM" target="_blank" rel="noopener">Instagram</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= MODAL DE CONFIRMAÇÃO =================
+       Fica escondido e aparece quando a mensagem é "enviada" -->
+  <div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="tituloModal">
+    <div class="modal-caixa">
+      <span class="modal-icone">✅</span>
+      <h3 id="tituloModal">Mensagem enviada com sucesso!</h3>
+      <p>Obrigada pelo contato. Responderei em breve.</p>
+      <button class="botao" id="fecharModal">Fechar</button>
+    </div>
+  </div>
+
+  <!-- ================= RODAPÉ ================= -->
+  <footer class="rodape">
+    <p>© 2026 Julia Sunmy · Feito com HTML, CSS e JavaScript</p>
+  </footer>
+
+  <!-- Script carregado no fim para que todos os elementos já existam -->
+  <script src="script.js"></script>
+</body>
+</html>

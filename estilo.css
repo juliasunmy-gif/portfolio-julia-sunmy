@@ -1,0 +1,447 @@
+/* =========================================================
+   estilo.css - Portfólio Julia Sunmy
+   CSS puro, sem frameworks.
+   ========================================================= */
+
+/* ---------- VARIÁVEIS DE COR (TEMA CLARO) ----------
+   Guardar as cores em variáveis facilita trocar o tema:
+   o tema escuro só redefine estas variáveis. */
+:root {
+  --fundo: #fbf8f4;
+  --fundo-alt: #f1ebe3;
+  --cartao: #ffffff;
+  --texto: #1f1b2e;
+  --texto-suave: #5b5670;
+  --destaque: #7b3fe4;
+  --destaque-escuro: #5a26b8;
+  --borda: #e4ddd3;
+  --erro: #d62d4b;
+  --sombra: 0 8px 24px rgba(31, 27, 46, 0.08);
+}
+
+/* ---------- TEMA ESCURO ----------
+   Quando o JavaScript adiciona a classe "tema-escuro" no <body>,
+   estas cores substituem as do tema claro. */
+body.tema-escuro {
+  --fundo: #15131f;
+  --fundo-alt: #1d1a2b;
+  --cartao: #242036;
+  --texto: #f3f0fa;
+  --texto-suave: #b8b2cc;
+  --destaque: #a77bff;
+  --destaque-escuro: #8c5cf0;
+  --borda: #353049;
+  --erro: #ff6b84;
+  --sombra: 0 8px 24px rgba(0, 0, 0, 0.35);
+}
+
+/* ---------- RESET BÁSICO ---------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box; /* largura inclui padding e borda */
+}
+
+html {
+  scroll-behavior: smooth;   /* rolagem suave ao clicar no menu */
+  scroll-padding-top: 80px;  /* evita que o menu fixo cubra o título da seção */
+}
+
+body {
+  font-family: "Poppins", Arial, sans-serif;
+  font-weight: 500;
+  background: var(--fundo);
+  color: var(--texto);
+  line-height: 1.7;
+  transition: background 0.3s, color 0.3s; /* troca de tema suave */
+}
+
+a { color: var(--destaque); }
+
+.container {
+  width: 90%;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+/* ---------- CABEÇALHO FIXO ---------- */
+.cabecalho {
+  position: fixed;  /* fica sempre visível no topo */
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 100;
+  height: 70px;
+  padding: 0 5%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: var(--fundo);
+  border-bottom: 1px solid var(--borda);
+}
+
+.logo {
+  font-size: 1.4rem;
+  font-weight: 800;
+  color: var(--texto);
+  text-decoration: none;
+}
+.logo span { color: var(--destaque); }
+
+.menu {
+  display: flex;
+  gap: 28px;
+}
+
+.menu-link {
+  color: var(--texto);
+  text-decoration: none;
+  font-weight: 700;
+  padding: 4px 0;
+  border-bottom: 3px solid transparent;
+  transition: border-color 0.2s, color 0.2s;
+}
+
+/* Link da seção visível no momento (classe colocada pelo JavaScript) */
+.menu-link:hover,
+.menu-link.ativo {
+  color: var(--destaque);
+  border-color: var(--destaque);
+}
+
+.acoes {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.botao-tema {
+  background: var(--fundo-alt);
+  border: 1px solid var(--borda);
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  font-size: 1.1rem;
+  cursor: pointer;
+}
+
+/* Botão hambúrguer: escondido no computador */
+.botao-menu {
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 6px;
+}
+.botao-menu span {
+  width: 26px;
+  height: 3px;
+  background: var(--texto);
+  border-radius: 3px;
+}
+
+/* ---------- SEÇÕES ---------- */
+.secao {
+  padding: 100px 0 80px;
+}
+.secao:nth-of-type(even) {
+  background: var(--fundo-alt); /* alterna a cor de fundo das seções */
+}
+
+.titulo-secao {
+  font-size: 2.2rem;
+  font-weight: 800;
+  text-align: center;
+  margin-bottom: 40px;
+}
+/* Pequena linha decorativa abaixo do título */
+.titulo-secao::after {
+  content: "";
+  display: block;
+  width: 60px;
+  height: 5px;
+  margin: 10px auto 0;
+  border-radius: 5px;
+  background: var(--destaque);
+}
+
+.subtitulo-secao {
+  font-size: 1.4rem;
+  font-weight: 700;
+  margin: 50px 0 20px;
+}
+
+.centro { text-align: center; color: var(--texto-suave); }
+
+/* ---------- SOBRE MIM ---------- */
+.secao-sobre {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+}
+
+.sobre-grid {
+  display: grid;
+  grid-template-columns: 1.6fr 1fr;
+  gap: 50px;
+  align-items: center;
+}
+
+.etiqueta {
+  color: var(--destaque);
+  font-weight: 700;
+}
+
+.sobre-texto h1 {
+  font-size: 3.2rem;
+  font-weight: 800;
+  line-height: 1.1;
+}
+
+.subtitulo {
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: var(--texto-suave);
+  margin: 8px 0 20px;
+}
+
+.sobre-texto p { margin-bottom: 14px; }
+.sobre-texto h3 { margin: 24px 0 12px; font-weight: 700; }
+
+.foto {
+  width: 100%;
+  max-width: 340px;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  object-fit: cover;
+  justify-self: center;
+  box-shadow: var(--sombra);
+}
+
+/* Círculo com iniciais (usado enquanto não houver foto) */
+.foto-iniciais {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 5rem;
+  font-weight: 800;
+  color: #fff;
+  background: linear-gradient(135deg, var(--destaque), #e2669a);
+}
+
+/* ---------- TAGS (hobbies, ferramentas) ---------- */
+.lista-tags {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 24px;
+}
+.lista-tags li {
+  background: var(--cartao);
+  border: 1px solid var(--borda);
+  padding: 6px 14px;
+  border-radius: 30px;
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+.lista-tags.pequena li {
+  font-size: 0.8rem;
+  padding: 3px 10px;
+}
+
+/* ---------- BOTÕES ---------- */
+.botao {
+  display: inline-block;
+  background: var(--destaque);
+  color: #fff;
+  font-family: inherit;
+  font-weight: 700;
+  font-size: 1rem;
+  padding: 12px 28px;
+  border: none;
+  border-radius: 30px;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.2s;
+}
+.botao:hover {
+  background: var(--destaque-escuro);
+  transform: translateY(-2px);
+}
+.botao-pequeno {
+  padding: 8px 20px;
+  font-size: 0.9rem;
+  margin-top: auto; /* empurra o botão para o fim do cartão */
+}
+
+/* ---------- CARTÕES (formação e portfólio) ---------- */
+.grade-cartoes {
+  display: grid;
+  /* cria quantas colunas couberem, com no mínimo 250px cada */
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 24px;
+}
+
+.cartao {
+  background: var(--cartao);
+  border: 1px solid var(--borda);
+  border-radius: 18px;
+  padding: 28px;
+  box-shadow: var(--sombra);
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.2s;
+}
+.cartao:hover { transform: translateY(-5px); }
+
+.cartao-icone { font-size: 2rem; margin-bottom: 10px; }
+.cartao h3 { font-weight: 700; line-height: 1.3; margin-bottom: 6px; }
+.cartao p { color: var(--texto-suave); margin-bottom: 14px; }
+.cartao .cartao-local { color: var(--destaque); font-weight: 700; margin-bottom: 8px; }
+
+/* ---------- IDIOMAS (barras de nível) ---------- */
+.idiomas {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px 40px;
+}
+.idioma-topo {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 6px;
+}
+.idioma-topo span { color: var(--texto-suave); font-size: 0.9rem; }
+.barra {
+  height: 10px;
+  background: var(--borda);
+  border-radius: 10px;
+  overflow: hidden;
+}
+.nivel {
+  height: 100%;
+  background: var(--destaque);
+  border-radius: 10px;
+}
+
+/* ---------- FORMULÁRIO DE CONTATO ---------- */
+.contato-container { max-width: 650px; }
+
+.formulario {
+  background: var(--cartao);
+  border: 1px solid var(--borda);
+  border-radius: 18px;
+  padding: 32px;
+  margin-top: 30px;
+  box-shadow: var(--sombra);
+}
+
+.campo { margin-bottom: 18px; }
+.campo label { display: block; font-weight: 700; margin-bottom: 6px; }
+
+.campo input,
+.campo textarea {
+  width: 100%;
+  padding: 12px 14px;
+  font-family: inherit;
+  font-size: 1rem;
+  font-weight: 500;
+  color: var(--texto);
+  background: var(--fundo);
+  border: 2px solid var(--borda);
+  border-radius: 10px;
+  resize: vertical;
+}
+.campo input:focus,
+.campo textarea:focus {
+  outline: none;
+  border-color: var(--destaque);
+}
+
+/* Campo com erro (classe colocada pelo JavaScript) */
+.campo.invalido input,
+.campo.invalido textarea { border-color: var(--erro); }
+
+.erro {
+  display: block;
+  color: var(--erro);
+  font-weight: 600;
+  min-height: 1.2em;
+  margin-top: 4px;
+}
+
+.redes {
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+  margin-top: 30px;
+  font-weight: 700;
+}
+
+/* ---------- MODAL ---------- */
+.modal {
+  display: none; /* escondido até o JavaScript mostrar */
+  position: fixed;
+  inset: 0;
+  z-index: 200;
+  background: rgba(0, 0, 0, 0.55);
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+.modal.aberto { display: flex; }
+
+.modal-caixa {
+  background: var(--cartao);
+  border-radius: 18px;
+  padding: 36px;
+  max-width: 400px;
+  text-align: center;
+  box-shadow: var(--sombra);
+}
+.modal-icone { font-size: 3rem; }
+.modal-caixa h3 { font-weight: 800; margin: 10px 0; }
+.modal-caixa p { color: var(--texto-suave); margin-bottom: 20px; }
+
+/* ---------- RODAPÉ ---------- */
+.rodape {
+  text-align: center;
+  padding: 26px;
+  color: var(--texto-suave);
+  border-top: 1px solid var(--borda);
+}
+
+/* =========================================================
+   RESPONSIVIDADE: ajustes para telas menores (celular/tablet)
+   ========================================================= */
+@media (max-width: 800px) {
+  /* Mostra o botão hambúrguer */
+  .botao-menu { display: flex; }
+
+  /* O menu vira uma lista que desce abaixo do cabeçalho */
+  .menu {
+    position: absolute;
+    top: 70px;
+    left: 0;
+    right: 0;
+    flex-direction: column;
+    gap: 0;
+    background: var(--fundo);
+    border-bottom: 1px solid var(--borda);
+    display: none; /* escondido até clicar no hambúrguer */
+  }
+  .menu.aberto { display: flex; }
+  .menu-link { padding: 14px 5%; border-bottom: 1px solid var(--borda); }
+
+  /* Sobre mim em uma coluna, com a foto em cima */
+  .sobre-grid { grid-template-columns: 1fr; text-align: center; }
+  .foto { max-width: 200px; order: -1; }
+  .lista-tags { justify-content: center; }
+  .sobre-texto h1 { font-size: 2.4rem; }
+
+  .titulo-secao { font-size: 1.8rem; }
+  .formulario { padding: 22px; }
+}
