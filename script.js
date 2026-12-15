@@ -30,14 +30,14 @@ document.querySelectorAll(".menu-link").forEach(function (link) {
 /* ---------- 2. TEMA CLARO / ESCURO ---------- */
 const botaoTema = document.getElementById("botaoTema");
 
-// Aplica o tema e troca o ícone do botão
+// Aplica o tema e troca o texto do botão
 function aplicarTema(tema) {
   if (tema === "escuro") {
     document.body.classList.add("tema-escuro");
-    botaoTema.textContent = "☀️";
+    botaoTema.textContent = "Tema claro";
   } else {
     document.body.classList.remove("tema-escuro");
-    botaoTema.textContent = "🌙";
+    botaoTema.textContent = "Tema escuro";
   }
 }
 

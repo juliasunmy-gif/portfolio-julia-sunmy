@@ -1,27 +1,27 @@
 <!DOCTYPE html>
-<!-- Doctype HTML5: avisa ao navegador que a página usa o padrão HTML5 -->
+<!-- Doctype HTML5: informa ao navegador que a página segue o padrão HTML5 -->
 <html lang="pt-BR">
 <head>
-  <!-- Codificação de caracteres para exibir acentos corretamente -->
+  <!-- Codificação de caracteres para exibir corretamente os acentos -->
   <meta charset="UTF-8">
-  <!-- Faz o site se adaptar à largura da tela (celular, tablet, computador) -->
+  <!-- Adapta a página à largura da tela (celular, tablet e computador) -->
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Portfólio de Julia Sunmy - Enfermagem e Ciência de Dados">
+  <meta name="description" content="Portfólio profissional de Julia Sunmy: Enfermagem, Análise e Ciência de Dados em Saúde">
   <title>Julia Sunmy | Portfólio</title>
 
-  <!-- Fonte Poppins (Google Fonts) - apenas fonte, não é framework -->
+  <!-- Fonte Poppins (Google Fonts): apenas tipografia, não é framework -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
 
-  <!-- Folha de estilo própria (CSS puro, sem frameworks) -->
+  <!-- Folha de estilo externa (CSS puro, sem frameworks) -->
   <link rel="stylesheet" href="estilo.css">
 </head>
 <body>
 
   <!-- ================= CABEÇALHO E MENU =================
-       O menu fica fixo no topo e aparece em todas as seções.
-       Cada link leva a uma seção da página por âncora (#id). -->
+       O menu permanece fixo no topo e fica visível em todas as seções.
+       Cada link leva à seção correspondente por âncora (#id). -->
   <header class="cabecalho">
     <a href="#sobre" class="logo">Julia<span>Sunmy</span></a>
 
@@ -33,9 +33,9 @@
     </nav>
 
     <div class="acoes">
-      <!-- Botão que alterna entre tema claro e escuro (controlado no script.js) -->
-      <button class="botao-tema" id="botaoTema" aria-label="Alternar tema claro/escuro">🌙</button>
-      <!-- Botão "hambúrguer": só aparece no celular e abre/fecha o menu -->
+      <!-- Botão que alterna entre os temas claro e escuro (controlado no script.js) -->
+      <button class="botao-tema" id="botaoTema" aria-label="Alternar tema claro/escuro">Tema escuro</button>
+      <!-- Botão "hambúrguer": aparece somente em telas pequenas e abre/fecha o menu -->
       <button class="botao-menu" id="botaoMenu" aria-label="Abrir menu" aria-expanded="false">
         <span></span><span></span><span></span>
       </button>
@@ -48,34 +48,39 @@
     <section id="sobre" class="secao secao-sobre">
       <div class="container sobre-grid">
         <div class="sobre-texto">
-          <p class="etiqueta">Olá, eu sou</p>
+          <p class="etiqueta">Portfólio profissional</p>
           <h1>Julia Sunmy</h1>
-          <h2 class="subtitulo">Estudante de Enfermagem e Ciência de Dados</h2>
+          <h2 class="subtitulo">Graduanda em Enfermagem e em Ciência de Dados | Análise e Ciência de Dados em Saúde</h2>
           <p>
-            Nasci em Lima, no Peru, morei em Toyohashi, no Japão, dos 3 aos 10 anos
-            e depois me mudei para o Brasil, onde moro desde então. Hoje vivo em São Paulo,
-            onde curso Enfermagem na Unifesp e, ao mesmo tempo, Ciência de Dados na Uninter.
+            Sou graduanda em Enfermagem pela Escola Paulista de Enfermagem da Universidade Federal
+            de São Paulo (EPE/Unifesp) e em Ciência de Dados pelo Centro Universitário Internacional
+            Uninter. Meu objetivo profissional é atuar como analista e cientista de dados na área da
+            saúde, aplicando métodos quantitativos e computacionais a dados clínicos e epidemiológicos
+            para apoiar a tomada de decisão em saúde.
           </p>
           <p>
-            Meu objetivo é unir as duas áreas: usar dados e tecnologia para resolver
-            problemas reais da saúde, atuando com análise de dados em saúde e healthtech.
+            Desenvolvo pesquisa de iniciação científica (PIBIT/CNPq) voltada à vigilância de bactérias
+            multirresistentes a partir de bases públicas do DataSUS e sou coautora de artigo publicado
+            na Revista Brasileira de Enfermagem. Natural de Lima (Peru), vivi no Japão durante a
+            infância e resido no Brasil, o que me permitiu desenvolver comunicação em espanhol,
+            português, japonês e inglês.
           </p>
 
-          <!-- Lista de hobbies e interesses -->
-          <h3>Hobbies e interesses</h3>
+          <!-- Lista de interesses e atividades complementares -->
+          <h3>Interesses e atividades</h3>
           <ul class="lista-tags">
-            <li>🎶 Canto no coral</li>
-            <li>🇯🇵 Dou aulas de japonês</li>
-            <li>🌎 Aprender idiomas</li>
-            <li>🤖 IA e automações</li>
+            <li>Inteligência artificial aplicada à saúde</li>
+            <li>Epidemiologia e saúde pública</li>
+            <li>Automação de processos</li>
+            <li>Docência de língua japonesa</li>
+            <li>Canto coral</li>
           </ul>
 
-          <a href="#contato" class="botao">Fale comigo</a>
+          <a href="#contato" class="botao">Entrar em contato</a>
         </div>
 
-        <!-- Foto de perfil: se tiver uma foto, salve como "foto.jpg" na pasta "imagens"
-             e troque a div abaixo por: <img src="imagens/foto.jpg" alt="Foto de Julia Sunmy" class="foto"> -->
-        <div class="foto foto-iniciais" aria-hidden="true">JS</div>
+        <!-- Foto de perfil (arquivo foto.jpg na mesma pasta do index.html) -->
+        <img src="foto.jpg" alt="Foto de Julia Sunmy" class="foto">
       </div>
     </section>
 
@@ -84,42 +89,39 @@
       <div class="container">
         <h2 class="titulo-secao">Formação</h2>
 
-        <!-- Formação acadêmica em formato de cartões -->
+        <!-- Formação acadêmica e complementar em formato de cartões -->
         <div class="grade-cartoes">
           <article class="cartao">
-            <span class="cartao-icone">🩺</span>
             <h3>Bacharelado em Enfermagem</h3>
-            <p class="cartao-local">Universidade Federal de São Paulo (Unifesp)</p>
-            <p>Curso presencial em período integral. Em andamento.</p>
+            <p class="cartao-local">Escola Paulista de Enfermagem, Universidade Federal de São Paulo (EPE/Unifesp)</p>
+            <p>Em andamento. Estágios curriculares em neonatologia, pediatria, saúde mental e saúde da mulher.</p>
           </article>
 
           <article class="cartao">
-            <span class="cartao-icone">📊</span>
             <h3>Graduação em Ciência de Dados</h3>
             <p class="cartao-local">Centro Universitário Internacional Uninter</p>
-            <p>Curso a distância. Previsão de conclusão: abril de 2028.</p>
+            <p>Em andamento, na modalidade a distância. Previsão de conclusão: abril de 2028.</p>
           </article>
 
           <article class="cartao">
-            <span class="cartao-icone">🔬</span>
             <h3>Iniciação Científica (PIBIT/CNPq)</h3>
-            <p class="cartao-local">Unifesp</p>
-            <p>Pesquisa sobre bactérias multirresistentes com dados públicos do DataSUS.</p>
+            <p class="cartao-local">EPE/Unifesp, 2026 · Orientação: Prof. Dr. Hugo Fernandes</p>
+            <p>Projeto "Dados clínicos e real-world data na avaliação de bactérias multirresistentes:
+              contribuições da ciência de dados à vigilância em saúde".</p>
           </article>
 
           <article class="cartao">
-            <span class="cartao-icone">📄</span>
-            <h3>Publicação científica</h3>
-            <p class="cartao-local">Revista Brasileira de Enfermagem (2026)</p>
-            <p>Coautora de revisão de escopo sobre inteligência artificial e violência interpessoal.</p>
+            <h3>Google Data Analytics</h3>
+            <p class="cartao-local">Certificado profissional Google (Coursera)</p>
+            <p>Em andamento. Fundamentos de análise de dados: preparação, limpeza, análise e visualização.</p>
           </article>
         </div>
 
-        <!-- Idiomas com barras de nível (largura definida no CSS) -->
+        <!-- Idiomas com barras de nível (largura definida em cada barra) -->
         <h3 class="subtitulo-secao">Idiomas</h3>
         <ul class="idiomas">
           <li>
-            <div class="idioma-topo"><strong>Espanhol</strong><span>Nativo</span></div>
+            <div class="idioma-topo"><strong>Espanhol</strong><span>Língua materna</span></div>
             <div class="barra"><div class="nivel" style="width: 100%"></div></div>
           </li>
           <li>
@@ -127,7 +129,7 @@
             <div class="barra"><div class="nivel" style="width: 95%"></div></div>
           </li>
           <li>
-            <div class="idioma-topo"><strong>Japonês</strong><span>Avançado (professora)</span></div>
+            <div class="idioma-topo"><strong>Japonês</strong><span>Avançado</span></div>
             <div class="barra"><div class="nivel" style="width: 90%"></div></div>
           </li>
           <li>
@@ -136,13 +138,12 @@
           </li>
         </ul>
 
-        <!-- Ferramentas e tecnologias que estudo -->
-        <h3 class="subtitulo-secao">Ferramentas</h3>
+        <!-- Ferramentas e tecnologias utilizadas nos estudos e projetos -->
+        <h3 class="subtitulo-secao">Ferramentas e tecnologias</h3>
         <ul class="lista-tags">
-          <li>Python</li>
-          <li>pandas</li>
+          <li>Python (pandas)</li>
           <li>R</li>
-          <li>MySQL</li>
+          <li>SQL (MySQL)</li>
           <li>Streamlit</li>
           <li>Git e GitHub</li>
           <li>HTML, CSS e JavaScript</li>
@@ -151,21 +152,21 @@
     </section>
 
     <!-- ================= SEÇÃO 3: PORTFÓLIO =================
-         Cada cartão apresenta um trabalho real; os que têm link público
-         abrem em nova aba. -->
+         Cada cartão apresenta um trabalho real; os links abrem em nova aba
+         (target="_blank") para que o visitante não saia do portfólio. -->
     <section id="portfolio" class="secao">
       <div class="container">
         <h2 class="titulo-secao">Portfólio</h2>
 
         <div class="grade-cartoes">
-          <!-- Artigo científico publicado (link para a página oficial no SciELO) -->
+          <!-- Artigo científico publicado (página oficial no SciELO) -->
           <article class="cartao projeto">
-            <span class="cartao-icone">📄</span>
-            <h3>Artigo: IA no enfrentamento da violência interpessoal</h3>
+            <p class="cartao-tipo">Artigo científico</p>
+            <h3>Inteligência artificial no enfrentamento da violência interpessoal</h3>
             <p>
-              Revisão de escopo, da qual sou coautora, que mapeia como a inteligência artificial
-              tem sido usada contra a violência interpessoal em populações vulneráveis.
-              Publicada na Revista Brasileira de Enfermagem (2026).
+              Revisão de escopo, em coautoria, que mapeia as aplicações da inteligência artificial
+              no enfrentamento da violência interpessoal contra populações vulneráveis.
+              Revista Brasileira de Enfermagem, 2026.
             </p>
             <ul class="lista-tags pequena">
               <li>Inteligência artificial</li><li>Saúde pública</li><li>Revisão de escopo</li>
@@ -173,13 +174,14 @@
             <a href="https://www.scielo.br/j/reben/a/J7przXzVMLxXj9Jbv5JTYkt/" class="botao botao-pequeno" target="_blank" rel="noopener">Ler artigo</a>
           </article>
 
-          <!-- App em Python/Streamlit (código no GitHub) -->
+          <!-- Aplicação em Python/Streamlit (código no GitHub) -->
           <article class="cartao projeto">
-            <span class="cartao-icone">🌿</span>
-            <h3>Saúde em Foco: Estilo de Vida Fantástico</h3>
+            <p class="cartao-tipo">Aplicação web</p>
+            <h3>Saúde em Foco</h3>
             <p>
-              Aplicação web para avaliar o estilo de vida usando a versão brasileira
-              do Questionário Estilo de Vida Fantástico.
+              Aplicação para avaliação do estilo de vida baseada na versão brasileira do
+              Questionário Estilo de Vida Fantástico, com cálculo de pontuação e visualização
+              dos resultados.
             </p>
             <ul class="lista-tags pequena">
               <li>Python</li><li>Streamlit</li><li>Saúde</li>
@@ -187,13 +189,13 @@
             <a href="https://github.com/juliasunmy-gif/saude-em-foco" class="botao botao-pequeno" target="_blank" rel="noopener">Ver código</a>
           </article>
 
-          <!-- Cartão do próprio site: código aberto no GitHub -->
+          <!-- Este próprio site, com código aberto no GitHub -->
           <article class="cartao projeto">
-            <span class="cartao-icone">💻</span>
-            <h3>Este portfólio</h3>
+            <p class="cartao-tipo">Desenvolvimento web</p>
+            <h3>Portfólio pessoal</h3>
             <p>
-              Site pessoal feito do zero com HTML, CSS e JavaScript puros: menu responsivo,
-              tema claro/escuro e formulário com validação.
+              Site desenvolvido com HTML, CSS e JavaScript, sem frameworks: layout responsivo,
+              tema claro e escuro e formulário de contato com validação.
             </p>
             <ul class="lista-tags pequena">
               <li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>GitHub Pages</li>
@@ -201,15 +203,16 @@
             <a href="https://github.com/juliasunmy-gif/portfolio-julia-sunmy" class="botao botao-pequeno" target="_blank" rel="noopener">Ver código</a>
           </article>
 
+          <!-- Perfil profissional de divulgação científica -->
           <article class="cartao projeto">
-            <span class="cartao-icone">📱</span>
+            <p class="cartao-tipo">Divulgação científica</p>
             <h3>Perfil @juh.sunmy</h3>
             <p>
-              Perfil no Instagram onde produzo conteúdo sobre saúde, ciência de dados
-              e rotina, sempre com base em fontes científicas.
+              Produção de conteúdo sobre saúde e ciência de dados, fundamentado em
+              evidências científicas e fontes confiáveis.
             </p>
             <ul class="lista-tags pequena">
-              <li>Divulgação científica</li><li>Saúde</li><li>Dados</li>
+              <li>Saúde</li><li>Ciência de dados</li><li>Comunicação</li>
             </ul>
             <a href="https://www.instagram.com/juh.sunmy/" class="botao botao-pequeno" target="_blank" rel="noopener">Ver perfil</a>
           </article>
@@ -219,18 +222,18 @@
 
     <!-- ================= SEÇÃO 4: CONTATO =================
          Formulário com nome, e-mail e mensagem.
-         "novalidate" desliga a validação automática do navegador,
-         porque a validação é feita por nós no script.js -->
+         O atributo "novalidate" desativa a validação automática do navegador,
+         pois a validação é feita no script.js. -->
     <section id="contato" class="secao">
       <div class="container contato-container">
         <h2 class="titulo-secao">Contato</h2>
-        <p class="centro">Quer conversar sobre saúde, dados ou algum projeto? Me mande uma mensagem!</p>
+        <p class="centro">Para oportunidades profissionais, projetos ou colaborações em pesquisa, envie uma mensagem.</p>
 
         <form id="formContato" class="formulario" novalidate>
           <div class="campo">
             <label for="nome">Nome</label>
             <input type="text" id="nome" name="nome" placeholder="Seu nome">
-            <!-- Espaço onde o JavaScript mostra o erro deste campo -->
+            <!-- Espaço em que o JavaScript exibe o erro deste campo -->
             <small class="erro" id="erroNome"></small>
           </div>
 
@@ -249,7 +252,7 @@
           <button type="submit" class="botao">Enviar mensagem</button>
         </form>
 
-        <!-- Links para redes profissionais -->
+        <!-- Links para perfis profissionais -->
         <div class="redes">
           <a href="https://github.com/juliasunmy-gif" target="_blank" rel="noopener">GitHub</a>
           <a href="https://www.instagram.com/juh.sunmy/" target="_blank" rel="noopener">Instagram</a>
@@ -259,22 +262,21 @@
   </main>
 
   <!-- ================= MODAL DE CONFIRMAÇÃO =================
-       Fica escondido e aparece quando a mensagem é "enviada" -->
+       Permanece oculto e é exibido quando a mensagem é "enviada" -->
   <div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="tituloModal">
     <div class="modal-caixa">
-      <span class="modal-icone">✅</span>
       <h3 id="tituloModal">Mensagem enviada com sucesso!</h3>
-      <p>Obrigada pelo contato. Responderei em breve.</p>
+      <p>Agradeço o contato. Retornarei em breve.</p>
       <button class="botao" id="fecharModal">Fechar</button>
     </div>
   </div>
 
   <!-- ================= RODAPÉ ================= -->
   <footer class="rodape">
-    <p>© 2026 Julia Sunmy · Feito com HTML, CSS e JavaScript</p>
+    <p>© 2026 Julia Sunmy. Desenvolvido com HTML, CSS e JavaScript.</p>
   </footer>
 
-  <!-- Script carregado no fim para que todos os elementos já existam -->
+  <!-- Script carregado ao final, quando todos os elementos já existem -->
   <script src="script.js"></script>
 </body>
 </html>
